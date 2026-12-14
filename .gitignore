@@ -1,0 +1,3 @@
+cluster/ssh/
+cluster/project/*
+!cluster/project/*.c
